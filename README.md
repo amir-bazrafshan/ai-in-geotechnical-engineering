@@ -20,7 +20,7 @@ This repository provides datasets and Python examples for studying machine learn
 
 ## Getting started with Python
 
-Run the following example in Google Colab or a Python environment with `pandas` installed. It reads the CSV directly from GitHub without a manual download.
+Run the following example in a Python environment with `pandas` installed. It reads the CSV directly from GitHub without a manual download.
 
 ```python
 import pandas as pd
